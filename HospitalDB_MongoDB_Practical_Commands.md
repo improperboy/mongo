@@ -7,7 +7,7 @@ are run in PowerShell/CMD; all other commands are run inside `mongosh`.
 > **Prerequisites:** MongoDB Server is installed and running, and
 > `mongosh` is installed. The examples use a local server at
 > `mongodb://127.0.0.1:27017`.
-
+-- Chatgpt
 ## 0. Open MongoDB from your terminal
 
 **PowerShell / CMD:**
